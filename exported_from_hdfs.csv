@@ -1,0 +1,7 @@
+city,datetime,temperature,feels_like,humidity,pressure,wind_speed,description
+Moscow,2026-05-05 09:42:40,15.99,14.85,46,1008,4.33,few clouds
+London,2026-05-05 09:42:41,12.05,11.56,86,1014,3.6,overcast clouds
+New York,2026-05-05 09:42:41,18.56,17.75,49,1011,4.12,clear sky
+Tokyo,2026-05-05 09:42:41,19.14,17.84,28,1020,6.69,scattered clouds
+Sydney,2026-05-05 09:42:42,19.61,19.09,56,1018,7.72,few clouds
+Cape Town,2026-05-05 09:42:42,11.89,11.54,92,1013,2.57,scattered clouds
